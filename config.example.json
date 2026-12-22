@@ -1,0 +1,21 @@
+{
+  "feeds": [
+    "https://habr.com/ru/rss/articles/?fl=ru",
+    "https://www.python.org/blogs/rss/"
+  ],
+  "include_keywords": [
+    "python",
+    "telegram",
+    "sqlite",
+    "javascript",
+    "backend"
+  ],
+  "exclude_keywords": [
+    "дайджест",
+    "ваканси",
+    "реклама",
+    "крипто"
+  ],
+  "max_summary_length": 320,
+  "request_timeout_sec": 15
+}
